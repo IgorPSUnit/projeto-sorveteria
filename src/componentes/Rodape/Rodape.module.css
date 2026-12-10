@@ -1,0 +1,51 @@
+.container {
+    width: 100%;
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container_contatos {
+    width: 100%;
+    max-width: 1024px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.rodape_img {
+    width: 100px;
+    height: 100px;
+}
+
+.container_cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.card_contato{
+    width: 20%;
+    height: 100px;
+}
+
+.card_contato h3 {
+    font-size: 18px;
+}
+
+.card_contato p {
+    font-size: 16px;
+}
+
+.copyright {
+    width: 100%;
+    padding: 20px;
+    font-size: 16px;
+    text-align: center;
+}
