@@ -26,7 +26,7 @@ export default function Rodape() {
             </div>
           </div>
         </div>
-        <p className={estilos.copyright}>Gelateria. Orgulhosamente desenvolvido por "nome do desenvolvedor"</p>
+        <p className={estilos.copyright}>Gelateria. Orgulhosamente desenvolvido por "Igor Profeta Silveira (Panther DEV)"</p>
       </div>
     </footer>
   );

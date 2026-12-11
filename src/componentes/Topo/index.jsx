@@ -9,13 +9,13 @@ export default function Topo() {
       <div className={estilos.container}>
         <Image className={estilos.logo_img} src={Logo} alt="Logo" />
         <div className={estilos.container_links}>
-          <Link className={estilos.link} href="#">
+          <Link className={estilos.link} href="/">
             Home
           </Link>
-          <Link className={estilos.link} href="#">
+          <Link className={estilos.link} href="/Sabores">
             Sabores
           </Link>
-          <Link className={estilos.link} href="#">
+          <Link className={estilos.link} href="/Sobre">
             Sobre
           </Link>
         </div>
